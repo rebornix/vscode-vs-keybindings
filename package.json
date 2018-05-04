@@ -198,6 +198,16 @@
                 "key": "shift+enter",
                 "command": "editor.action.insertLineAfter",
                 "when": "editorTextFocus && !editorReadonly"
+            },
+            {
+                "key": "ctrl+m ctrl+o",
+                "command": "editor.foldAllMarkerRegions",
+                "when": "editorTextFocus"
+            },
+            {
+                "key": "ctrl+m ctrl+l",
+                "command": "editor.unfoldRecursively",
+                "when": "editorTextFocus"
             }
         ]
     },
