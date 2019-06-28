@@ -198,6 +198,16 @@
                 "key": "shift+enter",
                 "command": "editor.action.insertLineAfter",
                 "when": "editorTextFocus && !editorReadonly"
+            },
+            {
+                "key": "ctrl+shift+u",
+                "command": "editor.action.toUpperCase",
+                "when": "editorTextFocus"
+            },
+            {
+                "key": "ctrl+u",
+                "command": "editor.action.toLowerCase",
+                "when": "editorTextFocus"
             }
         ]
     },
