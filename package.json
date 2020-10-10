@@ -216,7 +216,11 @@
                     "by": "line",
                     "revealCursor": true
                 }
-            }
+            },
+            {
+                "key": "ctrl+shift+a",
+                "command": "workbench.files.action.showActiveFileInExplorer"
+            },
         ]
     },
     "scripts": {
