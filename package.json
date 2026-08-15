@@ -216,6 +216,10 @@
                     "by": "line",
                     "revealCursor": true
                 }
+            },
+            {
+                "key": "ctrl+alt+t",
+                "command": "workbench.action.terminal.toggleTerminal"
             }
         ]
     },
